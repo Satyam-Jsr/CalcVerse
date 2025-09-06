@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Gray Color Palette -->
+    <color name="dark_gray_primary">#2E2E2E</color>
+    <color name="dark_gray_primary_variant">#1E1E1E</color>
+    <color name="dark_gray_secondary">#424242</color>
+    <color name="dark_gray_secondary_variant">#212121</color>
+    <color name="dark_gray_background">#121212</color>
+    <color name="dark_gray_surface">#1E1E1E</color>
+
+    <!-- Text Colors (Dark Mode) -->
+    <color name="text_primary_dark">#E0E0E0</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+    <color name="text_primary_inverse_dark">#FFFFFF</color>
+
+    <!-- Conversion Type Text Colors (Dark Mode) -->
+    <color name="conversion_type_text_color_dark">#FFFFFF</color>
+    <color name="conversion_type_text_color_inactive_dark">#B0B0B0</color>
+
+    <!-- Button Colors (Dark Mode) -->
+    <color name="button_background_dark">#424242</color>
+    <color name="button_text_color_dark">#FFFFFF</color>
+    <color name="button_secondary_background_dark">#616161</color>
+
+    <!-- Compatibility Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

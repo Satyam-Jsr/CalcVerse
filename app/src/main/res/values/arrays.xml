@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Length Units -->
+    <string-array name="length_units">
+        <item>m</item>
+        <item>mm</item>
+        <item>cm</item>
+        <item>km</item>
+        <item>miles</item>
+        <item>inch</item>
+        <item>foot</item>
+        <item>yard</item>
+    </string-array>
+
+    <!-- Temperature Units -->
+    <string-array name="temperature_units">
+        <item>Celsius</item>
+        <item>Fahrenheit</item>
+        <item>Kelvin</item>
+        <item>Rankine</item>
+        <item>Reaumur</item>
+    </string-array>
+
+    <!-- Mass Units -->
+    <string-array name="mass_units">
+        <item>kg</item>
+        <item>g</item>
+        <item>ton</item>
+        <item>lbs</item>
+        <item>ounce</item>
+        <item>stone</item>
+        <item>gram</item>
+        <item>milligram</item>
+    </string-array>
+
+    <!-- Area Units -->
+    <string-array name="area_units">
+        <item>sq m</item>
+        <item>sq cm</item>
+        <item>sq km</item>
+        <item>sq acres</item>
+        <item>hectare</item>
+        <item>sq foot</item>
+        <item>sq inch</item>
+        <item>sq yard</item>
+    </string-array>
+
+    <!-- Date Units -->
+    <string-array name="date_units">
+        <item>Days</item>
+        <item>Months</item>
+        <item>Years</item>
+    </string-array>
+
+    <!-- BMI Units -->
+    <string-array name="bmi_units">
+        <item>Metric</item>
+        <item>Imperial</item>
+    </string-array>
+</resources>

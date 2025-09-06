@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for night mode -->
+    <style name="Theme.Calculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Dark Gray color palette -->
+        <item name="colorPrimary">@color/gray_primary_dark</item>
+        <item name="colorPrimaryVariant">@color/gray_primary_dark_variant</item>
+        <item name="colorSecondary">@color/gray_secondary_dark</item>
+        <item name="colorSecondaryVariant">@color/gray_secondary_dark_variant</item>
+
+        <!-- Background colors -->
+        <item name="android:windowBackground">@color/dark_gray_background</item>
+        <item name="backgroundColor">@color/dark_gray_background</item>
+        <item name="colorSurface">@color/dark_gray_surface</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_primary_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary_dark</item>
+        <item name="android:textColorPrimaryInverse">@color/text_primary_inverse_dark</item>
+
+        <!-- Compatibility colors -->
+        <item name="colorPrimaryDark">@color/primary_dark_color</item>
+        <item name="colorAccent">@color/accent_color</item>
+
+        <!-- Status bar and app bar -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:windowLightStatusBar" tools:ignore="NewApi">false</item>
+
+        <!-- Button styles -->
+        <item name="materialButtonStyle">@style/CalculatorDarkButtonStyle</item>
+    </style>
+
+    <!-- Dark Mode Button Style -->
+    <style name="CalculatorDarkButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/button_secondary_background_dark</item>
+        <item name="android:textColor">@color/button_text_color_dark</item>
+    </style>
+</resources>

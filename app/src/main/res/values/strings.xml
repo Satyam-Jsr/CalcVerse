@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CalcVerse</string>
+    <style name="fullscreen" parent="Theme.AppCompat.NoActionBar">true</style>
+</resources>
